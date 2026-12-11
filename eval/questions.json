@@ -1,0 +1,431 @@
+[
+ {
+  "q": "what is the late penalty for homework",
+  "course": "DATA 210",
+  "relevant": [
+   "penalty of 10% per day"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "how many free late days do I get",
+  "course": "DATA 210",
+  "relevant": [
+   "two free late days"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "can I get an extension",
+  "course": "DATA 210",
+  "relevant": [
+   "penalty of 10% per day"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "when are TA office hours",
+  "course": "DATA 210",
+  "relevant": [
+   "TA: Ravi Patel",
+   "TA: Mia Chen"
+  ],
+  "type": "schedule"
+ },
+ {
+  "q": "where does the professor meet students",
+  "course": "DATA 210",
+  "relevant": [
+   "Who: Prof. Marsh"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "how much is the midterm worth",
+  "course": "DATA 210",
+  "relevant": [
+   "Component: Midterm Exam"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "what percent of my grade is homework",
+  "course": "DATA 210",
+  "relevant": [
+   "Homework (6 assignments)"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "when is HW3 due",
+  "course": "DATA 210",
+  "relevant": [
+   "HW3 due"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "when is the final exam",
+  "course": "DATA 210",
+  "relevant": [
+   "Final Exam Dec 16"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "last day to drop without a W",
+  "course": "DATA 210",
+  "relevant": [
+   "last day to drop"
+  ],
+  "type": "admin"
+ },
+ {
+  "q": "what is the grading scale for an A",
+  "course": "DATA 210",
+  "relevant": [
+   "Letter grades"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "am I allowed to work with classmates on homework",
+  "course": "DATA 210",
+  "relevant": [
+   "discuss homework with classmates"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "when is the project proposal due",
+  "course": "DATA 210",
+  "relevant": [
+   "Project proposal due"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "what is the late penalty",
+  "course": "HIST 345",
+  "relevant": [
+   "deduction of one-third"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "how do I ask for an extension",
+  "course": "HIST 345",
+  "relevant": [
+   "Extensions must be requested"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "when are office hours",
+  "course": "HIST 345",
+  "relevant": [
+   "student hours"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "when does the TA meet with students",
+  "course": "HIST 345",
+  "relevant": [
+   "Laura Kim"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "when is the first short paper due",
+  "course": "HIST 345",
+  "relevant": [
+   "Short Paper 1 is due"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "when is the final research essay due",
+  "course": "HIST 345",
+  "relevant": [
+   "final research essay is due"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "how much is the research essay worth",
+  "course": "HIST 345",
+  "relevant": [
+   "research essay is worth 35%"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "what percentage are reading responses",
+  "course": "HIST 345",
+  "relevant": [
+   "Reading responses count for 20%"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "how many classes can I miss",
+  "course": "HIST 345",
+  "relevant": [
+   "miss two seminars"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "what is the absence policy",
+  "course": "HIST 345",
+  "relevant": [
+   "miss two seminars"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "how do I get disability accommodations",
+  "course": "HIST 345",
+  "relevant": [
+   "Disability Resources"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "when are reading responses due each week",
+  "course": "HIST 345",
+  "relevant": [
+   "every Sunday"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "where does the class meet",
+  "course": "HIST 345",
+  "relevant": [
+   "Gregory Hall 112"
+  ],
+  "type": "logistics"
+ },
+ {
+  "q": "what is the late penalty for machine problems",
+  "course": "ECE 280",
+  "relevant": [
+   "lose 20 points"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "is there a grace period",
+  "course": "ECE 280",
+  "relevant": [
+   "2-hour grace period"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "can I get an extension on an MP",
+  "course": "ECE 280",
+  "relevant": [
+   "No extensions are granted"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "when is MP3 due",
+  "course": "ECE 280",
+  "relevant": [
+   "MP3: UART driver"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "when are TA office hours",
+  "course": "ECE 280",
+  "relevant": [
+   "TA: Priya Nair",
+   "TA: Jordan Lee"
+  ],
+  "type": "schedule"
+ },
+ {
+  "q": "how much are quizzes worth",
+  "course": "ECE 280",
+  "relevant": [
+   "Quizzes (ProctorU) | Percent"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "how do I schedule ProctorU",
+  "course": "ECE 280",
+  "relevant": [
+   "schedule your ProctorU slot"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "when is the final exam",
+  "course": "ECE 280",
+  "relevant": [
+   "final exam is on Monday, December 14"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "deadline to drop the class",
+  "course": "ECE 280",
+  "relevant": [
+   "deadline to drop ECE 280"
+  ],
+  "type": "admin"
+ },
+ {
+  "q": "can I share code with friends",
+  "course": "ECE 280",
+  "relevant": [
+   "may not share code"
+  ],
+  "type": "policy"
+ },
+ {
+  "q": "what counts as cheating",
+  "course": "ECE 280",
+  "relevant": [
+   "may not share code"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "how much are the machine problems worth",
+  "course": "ECE 280",
+  "relevant": [
+   "Machine Problems (MP1-MP4) | Percent"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "who is the instructor",
+  "course": "STAT 431",
+  "relevant": [
+   "Trevor Park"
+  ],
+  "type": "logistics"
+ },
+ {
+  "q": "when are office hours",
+  "course": "STAT 431",
+  "relevant": [
+   "Wednesday, 10:30"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "who is the TA",
+  "course": "STAT 431",
+  "relevant": [
+   "Yinan Cheng"
+  ],
+  "type": "logistics"
+ },
+ {
+  "q": "how much is homework worth",
+  "course": "STAT 431",
+  "relevant": [
+   "55% homework"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "what percent of the grade is the final project",
+  "course": "STAT 431",
+  "relevant": [
+   "20% Final Project"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "when is the exam",
+  "course": "STAT 431",
+  "relevant": [
+   "Exam is scheduled",
+   "Exam (October 14)"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "when are quizzes due",
+  "course": "STAT 431",
+  "relevant": [
+   "hard deadline of Monday"
+  ],
+  "type": "deadline"
+ },
+ {
+  "q": "can I retake a quiz",
+  "course": "STAT 431",
+  "relevant": [
+   "Multiple attempts are permitted"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "what if I miss the exam",
+  "course": "STAT 431",
+  "relevant": [
+   "conflict with an exam",
+   "notify the instructor as early as possible"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "can I use ChatGPT",
+  "course": "STAT 431",
+  "relevant": [
+   "Generative AI tools may be permitted",
+   "using generative AI for this course"
+  ],
+  "type": "synonym"
+ },
+ {
+  "q": "what software do I need",
+  "course": "STAT 431",
+  "relevant": [
+   "R software environment"
+  ],
+  "type": "logistics"
+ },
+ {
+  "q": "what is the required textbook",
+  "course": "STAT 431",
+  "relevant": [
+   "Bayesian Statistical Methods"
+  ],
+  "type": "logistics"
+ },
+ {
+  "q": "what percentage do I need for an A",
+  "course": "STAT 431",
+  "relevant": [
+   "A 93%"
+  ],
+  "type": "grading"
+ },
+ {
+  "q": "what are the prerequisites",
+  "course": "STAT 431",
+  "relevant": [
+   "STAT 410"
+  ],
+  "type": "logistics"
+ },
+ {
+  "q": "where is lecture",
+  "course": "STAT 431",
+  "relevant": [
+   "4025 Campus Instructional Facility"
+  ],
+  "type": "logistics"
+ }
+]
