@@ -118,7 +118,7 @@ data/syllabi/                sample syllabi
 ```
 
 ## Use of AI tools
-We used an AI coding assistant (Claude) as an agentic AI tool to assist in building the frontend application, working off of our proposal and design. We defined the project and approach, tested the system on real UIUC syllabi, found problems and directed the fixes (e.g. Canvas-exported PDFs, office hour formats, number ranges), and we ran the evaluations. The CS 410 MPs were used as a foundation for the ranking and evaluation work, helping us build the overall retrieval approach used for CoursePal. The above documentation was generated with Claude and validated by Sathvik and Joshua.
+We used an AI coding assistant (Claude) as an agentic AI tool to assist in building the frontend application, working off of our proposal and design. We defined the project and approach, tested the system on real UIUC syllabi, found problems and directed the fixes (e.g. Canvas-exported PDFs, office hour formats, number ranges), and we ran the evaluations. The CS 410 MPs were used as a foundation for the ranking and evaluation work, helping us build the overall retrieval approach used for CoursePal. The above documentation was generated with Claude and validated by Sathvik and Joshua. All code was tested and validated locally before being pushed to GitHub. Collaboration was done through file sharing services and in-person handoff.
 
 ## Team contributions
 - **Joshua Romauld:** PDF parsing and passage chunking, date/time extraction, ground-truth question set and evaluation scripts.
