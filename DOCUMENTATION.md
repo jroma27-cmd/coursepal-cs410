@@ -431,4 +431,4 @@ Each member was responsible for the areas below: directing the implementation (w
 
 ## 8. Use of AI tools
 
-We used an AI coding assistant (Claude) for most of the code and documentation, working from our proposal and design. We defined the project and approach, tested the system on real UIUC syllabi, found problems and directed the fixes (e.g. Canvas-exported PDFs, office-hour formats, number ranges), and ran the evaluation. The retrieval approach builds on ranking and evaluation work from earlier CS 410 MPs.
+We used an AI coding assistant (Claude) as an agentic AI tool to assist in building the frontend application, working off of our proposal and design. We defined the project and approach, tested the system on real UIUC syllabi, found problems and directed the fixes (e.g. Canvas-exported PDFs, office hour formats, number ranges), and we ran the evaluations. The CS 410 MPs were used as a foundation for the ranking and evaluation work, helping us build the overall retrieval approach used for CoursePal. The above documentation was generated with Claude and validated by Sathvik and Joshua.
